@@ -6,10 +6,31 @@ Khoa Toán – Tin · Trường Đại học Sư phạm, Đại học Đà Nẵn
 
 Giáo viên giao bài cho từng lớp, đặt hạn và giới hạn số lần nộp. Học sinh viết hoặc tải mã nguồn lên, chạy thử và xem kết quả từng lần làm bài. Hệ thống chấm **Python, C++** bằng bộ test. Với **HTML, CSS**, học sinh xem trước giao diện, giáo viên cho điểm và nhận xét. Giáo viên có thể đối chiếu kết quả của cả lớp trên báo cáo hoặc xuất bảng điểm Excel và CSV.
 
-[Chạy nhanh](#chay-nhanh) · [Cài website](#cai-dat) · [Thử bài a + b](#bai-mau) · [Unit Test](#unit-test) · [Báo cáo 20 học sinh](#bao-cao) · [Xử lý lỗi](#loi) · [Thành viên](#nhom)
+[Dành cho người mới](#lan-dau) · [Chạy nhanh](#chay-nhanh) · [Cài website](#cai-dat) · [Thử bài a + b](#bai-mau) · [Unit Test](#unit-test) · [Báo cáo 20 học sinh](#bao-cao) · [Xử lý lỗi](#loi) · [Thành viên](#nhom)
 
 > [!IMPORTANT]
 > Đây là bản thực hành trên máy cá nhân. Chỉ chạy chương trình mẫu hoặc mã nguồn đã kiểm tra. Không mở máy chấm ra Internet. Nếu máy đã có dữ liệu `chamdiem`, giữ nguyên dữ liệu và đọc [hướng dẫn cho máy đã cài](docs/CAI_DAT.md#da-cai) trước khi nhập SQL.
+
+<a id="lan-dau"></a>
+
+## Lần đầu tải từ GitHub? Bắt đầu ở đây
+
+**[Mở hướng dẫn từng bước trên Windows](docs/CAI_DAT.md#nguoi-moi)** · [Tải mã nguồn nhánh main](https://github.com/minhquyen29mq-collab/CNPM-CuoiKy-Nhom4-CBTD/archive/refs/heads/main.zip)
+
+Bạn có thể chạy website bằng XAMPP và trình duyệt mà không cần biết Git. Muốn chấm thử bài Python, cài thêm Python 3. Nếu chỉ muốn xem Unit Test, sau khi giải nén và cài PHP 8.2+ hãy chuyển thẳng đến [mục 5](#unit-test).
+
+| Bước | Thao tác | Dấu hiệu làm đúng |
+|---|---|---|
+| 1. Tải | Mở [GitHub của nhóm](https://github.com/minhquyen29mq-collab/CNPM-CuoiKy-Nhom4-CBTD), chọn nhánh có `index.php` rồi bấm **Code → Download ZIP**. Giải nén. | Cùng cấp với `index.php` có `config`, `SQL` và `teacher`. |
+| 2. Đặt thư mục | Đổi tên thư mục chứa trực tiếp `index.php` thành `chamdiem`, đặt vào `htdocs` của XAMPP. | Nếu XAMPP nằm trên ổ D, đường dẫn là `D:\Xampp\htdocs\chamdiem\index.php`. |
+| 3. Bật máy chủ | Mở XAMPP Control Panel, chọn **Start** cho Apache và MySQL. | Mở được [phpMyAdmin](http://localhost/phpmyadmin/). |
+| 4. Cài dữ liệu | **Chỉ trên máy chưa có CSDL `chamdiem`**, nhập một lần `SQL/CBTD_CO_SO_DU_LIEU_TONG_HOP.sql` từ trang chủ phpMyAdmin. | Có 10 bảng, 2 lớp và 3 tài khoản. |
+| 5. Kết nối | [Tạo người dùng MySQL nếu cần](docs/CAI_DAT.md#tai-khoan-csdl). Sao chép `config/database.example.php` thành `config/database.local.php`, điền thông tin MySQL trên máy. | Mở `bao-cao-ab\0-KIEM-TRA.bat` thấy **Kết nối OK**. |
+| 6. Đăng nhập | Mở [trang đăng nhập](http://localhost/chamdiem/login.php), dùng `giaovien` và mật khẩu tạm `123456` rồi đổi mật khẩu. | Thấy lớp 10A1 và 10A2. Hãy [tạo đề đầu tiên](#bai-mau) vì bản cài mới chưa có bài tập. |
+
+Nếu ZIP chỉ chứa README, kiểm tra nhánh đang chọn. Khi nhóm chưa gộp mã vào `main`, chọn `dat/ban-cuoi-ky` nếu nhánh đó đã được đẩy lên GitHub. Sau khi gộp, ưu tiên nhánh `main`.
+
+**Từ lần thứ hai**, bật lại Apache và MySQL rồi mở trang đăng nhập bằng mật khẩu đã đổi. Không nhập lại SQL.
 
 ## Bốn thành phần của bài cuối kỳ
 
@@ -394,14 +415,14 @@ Xem [sơ đồ quan hệ 10 bảng và 15 khóa ngoại](docs/anh/erd.png). Dữ
 
 ## 9. Thành viên Nhóm 4
 
-| Thành viên | Phân công theo hồ sơ nhóm | Đóng góp |
+| Thành viên | Phần việc của từng thành viên | Đóng góp |
 |---|---|---:|
-| **Nguyễn Thị Minh Quyên** · Trưởng nhóm | Điều phối, phân tích yêu cầu, thiết kế CSDL và tổng hợp báo cáo | 17% |
-| Bùi Đình Đạt | Tích hợp nộp bài, bộ chấm Python/C++ và kiểm thử | 17% |
-| Ngô Thị Phương Thảo | Lớp, học sinh, phân công giáo viên và nhập CSV | 16,5% |
-| Trần Thị Diệu Huyền | Tạo và giao bài, thời hạn, lượt nộp và quản lý test | 16,5% |
-| Trần Phạm Phương Trinh | Đăng nhập, đổi mật khẩu, phân quyền và quản lý tài khoản | 16,5% |
-| Lê Thị Hương Giang | Bài nộp, chấm thủ công, thống kê và xuất bảng điểm | 16,5% |
+| Nguyễn Thị Minh Quyên · Trưởng nhóm | Đề xuất ý tưởng, xác định yêu cầu hệ thống. Thiết kế quy trình nghiệp vụ, bố cục giao diện và luồng điều hướng. Rà soát, đề xuất hoàn thiện sản phẩm. Điều phối tiến độ và hoàn thiện tài liệu Requirement & Design. | 17% |
+| Bùi Đình Đạt | Lập trình chức năng tạo, thiết lập và giao bài tập. Thực hành lập trình, nộp bài và quản lý lịch sử nộp bài. Tích hợp bộ chấm, cấu hình và triển khai hệ thống. | 17% |
+| Trần Phạm Phương Trinh | Phân tích, thiết kế nghiệp vụ và kiểm thử chức năng đăng nhập, đăng xuất, đổi mật khẩu, quản lý tài khoản giáo viên và phân quyền truy cập. | 16,5% |
+| Ngô Thị Phương Thảo | Phân tích, thiết kế nghiệp vụ và kiểm thử chức năng quản lý lớp học, học sinh, phân công giáo viên và nhập danh sách học sinh từ CSV. | 16,5% |
+| Trần Thị Diệu Huyền | Phân tích, thiết kế nghiệp vụ và kiểm thử chức năng quản lý test case, nhập bộ test, thiết lập trọng số và đánh giá kết quả chấm tự động. | 16,5% |
+| Lê Thị Hương Giang | Phân tích, thiết kế nghiệp vụ và kiểm thử chức năng quản lý kết quả bài nộp, chấm điểm thủ công, nhận xét, thống kê và xuất bảng điểm. | 16,5% |
 | **Tổng** | | **100%** |
 
 [Kho GitHub của Nhóm 4](https://github.com/minhquyen29mq-collab/CNPM-CuoiKy-Nhom4-CBTD) · [Release Notes](RELEASE_NOTES.md) · [Cài đặt chi tiết](docs/CAI_DAT.md) · [Hồ sơ kiểm thử](docs/KIEM_THU.md)
