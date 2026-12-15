@@ -1,0 +1,3 @@
+<FilesMatch "(?i)^(.*\.(sql|log|ini|lock|md|bat|bak)|composer\.json|phpunit\.xml|database\.local\.php)$">
+    Require all denied
+</FilesMatch>

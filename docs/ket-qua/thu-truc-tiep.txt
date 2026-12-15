@@ -1,0 +1,41 @@
+$ php tests/run.php --try "0.00001" "0" true
+PASS LIVE expected=true  observed=true  Dữ liệu nhập trực tiếp
+     actual="0.00001" reference="0"
+TOTAL=1 PASS=1 FAIL=0
+Exit code 0
+
+$ php tests/run.php --try "0.00002" "0" true
+FAIL LIVE expected=true  observed=false Dữ liệu nhập trực tiếp
+     actual="0.00002" reference="0"
+TOTAL=1 PASS=0 FAIL=1
+Exit code 1
+
+$ php tests/run.php --try "0.00002" "0" false
+PASS LIVE expected=false observed=false Dữ liệu nhập trực tiếp
+     actual="0.00002" reference="0"
+TOTAL=1 PASS=1 FAIL=0
+Exit code 0
+
+$ php tests/run.php --try "Hello" "Hello" true
+PASS LIVE expected=true  observed=true  Dữ liệu nhập trực tiếp
+     actual="Hello" reference="Hello"
+TOTAL=1 PASS=1 FAIL=0
+Exit code 0
+
+$ php tests/run.php --try "hello" "Hello" true
+FAIL LIVE expected=true  observed=false Dữ liệu nhập trực tiếp
+     actual="hello" reference="Hello"
+TOTAL=1 PASS=0 FAIL=1
+Exit code 1
+
+$ php tests/run.php --try "Hello" "hello" true
+FAIL LIVE expected=true  observed=false Dữ liệu nhập trực tiếp
+     actual="Hello" reference="hello"
+TOTAL=1 PASS=0 FAIL=1
+Exit code 1
+
+$ php tests/run.php --try "5.0" "5" true
+PASS LIVE expected=true  observed=true  Dữ liệu nhập trực tiếp
+     actual="5.0" reference="5"
+TOTAL=1 PASS=1 FAIL=0
+Exit code 0

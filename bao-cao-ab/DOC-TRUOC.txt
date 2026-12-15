@@ -1,0 +1,69 @@
+﻿NHÓM 4  •  PHIÊN BẢN 3  •  THỬ THỐNG KÊ BÁO CÁO CHO ĐỀ PYTHON a + b
+
+Đặt thư mục bao-cao-ab vào dự án chamdiem gốc có config/database.php đang hoạt động. Không chép vào Bao-Cao-AB\site và không chạy 1-MO-BAO-CAO.bat của bản riêng. Bản này tự dùng tài khoản MySQL hiện có của website. Không cần mysql.php, tài khoản root hoặc quyền tạo cơ sở dữ liệu.
+
+Dùng trên bản thực hành cục bộ của Chấm điểm Tin học đã cài đặt. Công cụ thêm một lớp và một đề có nhãn [DEMO AB] vào CSDL mà dự án đang dùng. Trong thời gian thử, mục “Tất cả lớp” sẽ tính cả dữ liệu mẫu. Hãy dùng bản sao CSDL nếu máy đang có dữ liệu học tập chính thức.
+
+CÁCH NHANH TRÊN WINDOWS
+
+1. Nếu dùng XAMPP, bật Apache và MySQL. Nếu đã dùng dịch vụ MySQL riêng thì giữ nguyên dịch vụ đang hoạt động. Kiểm tra website của nhóm đã đăng nhập được và đã chấm được Python. Hỗ trợ cả bản khai báo trực tiếp trong config/database.php và bản dùng database.example.php của nhóm. Giữ nguyên cấu hình đang dùng. Không nhập lại chamdiem.sql.
+
+2. Giải nén và đặt thư mục bao-cao-ab ngay trong thư mục dự án, ngang cấp với judge, teacher và config. Trên máy XAMPP mặc định, cần thấy tệp sau.
+   C:\xampp\htdocs\chamdiem\bao-cao-ab\1-TAO-LOP.bat
+
+   Nếu từng cài bản cũ trong dự án, chép đè các tệp trong thư mục bao-cao-ab. Giữ file du-lieu-mau.json nếu đã tạo lớp thành công trước đó.
+   Nhấp đúp 0-KIEM-TRA.bat. Lệnh này chỉ đọc cấu hình, kiểm tra kết nối, 10 bảng, số tài khoản giáo viên và số đề Python. Kiểm tra đường dẫn cấu hình và tên CSDL trên màn hình. Nếu đây là CSDL chính thức, dừng sau bước này.
+
+3. Khi thấy “Kết nối OK”, nhấp đúp 1-TAO-LOP.bat. Kiểm tra thư mục và tên CSDL hiển thị. Chọn một trong hai cách.
+   • Đề có sẵn của bạn. Gõ số ID ở đầu dòng đúng tên đề cộng a và b rồi nhấn Enter. Công cụ sao chép đề và toàn bộ cặp tệp test. Giáo viên tạo đề gốc sẽ được phân công lớp mới. Tên đề và điểm trung bình phụ thuộc dữ liệu của bạn.
+   • Đề mẫu 5 test. Để trống mã bài và nhấn Enter. Nhập tên đăng nhập của giáo viên hoặc nhấn Enter lần nữa nếu đúng tài khoản mặc định. Dùng cách này khi muốn kết quả khớp bảng đối chiếu bên dưới.
+
+4. Đọc thông tin, gõ TAO rồi Enter. Chờ thông báo hoàn tất. Có 20 học sinh mẫu, 16 bài Python được chấm thật và 4 em chưa nộp. Tài khoản mẫu bị khóa đăng nhập. Không cần nhập học sinh, mật khẩu hay điểm. Khi chạy lại 1-TAO-LOP.bat, công cụ hiển thị trạng thái và không tạo lớp trùng.
+
+5. Đăng nhập website bằng tài khoản giáo viên vừa hiển thị hoặc quản trị viên. Chọn “Thống kê báo cáo” rồi lọc lớp DEMO-TONG-AB. Đối chiếu dòng [DEMO AB] trong “Chi tiết theo bài tập”. Nút “Xuất bảng điểm” cho phép kiểm tra Excel hoặc CSV. Trong bảng xuất, học sinh 16 được 0 điểm, học sinh 17–20 để trống nếu dùng 5 test mẫu.
+
+6. Khi muốn thay đổi số liệu, chạy 2-NOP-THEM-4.bat và tải lại báo cáo bằng F5. Bốn em 17–20 sẽ nộp lời giải đúng. Mỗi em chỉ được tạo một bài. Chạy lại bước này khi đủ 20 em sẽ không tạo thêm.
+
+7. Khi thử xong, chạy 3-DON-MAU.bat và gõ XOA. Công cụ kiểm tra đúng đợt mẫu, dọn các bản ghi thử và tệp test đã sao chép. Chỉ bỏ thư mục bao-cao-ab sau khi dọn thành công. Đừng xóa du-lieu-mau.json hoặc chỉnh lớp, đề, điểm hay phân công mẫu bằng tay. Nếu dữ liệu liên quan đã bị sửa, công cụ dừng để tránh xóa nhầm. Nếu muốn quay về 16 bài, hãy dọn rồi tạo lại.
+
+KẾT QUẢ CẦN THẤY KHI NHẤN ENTER DÙNG ĐỀ MẪU
+
+• Bước 1. Đã nộp 16/20, tỷ lệ 80%, chưa nộp 4, điểm TB 7, cao nhất 10 và thấp nhất 0.
+• Bước 2. Đã nộp 20/20, tỷ lệ 100%, chưa nộp 0, điểm TB 7,6, cao nhất 10 và thấp nhất 0.
+• Điểm ban đầu lần lượt là 6 em được 10, 3 em được 8, 3 em được 6, 2 em được 4, 1 em được 2 và 1 em được 0. Tổng 112 chia 16 bằng 7. Điểm 0 tham gia tính trung bình, ô trống thì chưa. Sau khi thêm bốn bài đúng, tổng điểm là 152 chia 20 bằng 7,6.
+• Hai tệp Excel trong thư mục doi-chieu là bản xuất từ website khi chạy thử. Không nhập chúng vào CSDL. Tên đăng nhập mẫu có phần ngẫu nhiên, sẽ khác giữa các lần tạo.
+• Trang của dự án hiển thị biểu đồ điểm trung bình theo bài. Có thể xem từng điểm trong tệp xuất. Biểu đồ dùng Chart.js từ CDN và có thể cần mạng.
+
+CƠ CHẾ HOẠT ĐỘNG
+
+Công cụ tạo dữ liệu thực hành để kiểm tra thống kê. Nó tạo bản ghi nộp bài bằng PHP, sau đó gọi judge_submission() trong judge/judge.php của chính dự án trên từng bài. Mã Python của mỗi em được chạy với từng test. Ứng dụng lưu kết quả và lịch sử, còn teacher/reports.php tính số liệu. Công cụ không đi qua thao tác đăng nhập, nhập mã hoặc bấm Nộp của từng học sinh. Đây là bài thử báo cáo, tách biệt với Unit Test outputs_match().
+
+Đề mẫu có 5 cặp đầu vào, mỗi test 2 điểm. Đáp án được tính từ a + b.
+   2 và 3           →  5
+   7 và 0           →  7 (hai dòng)
+   -7.5 và 4.25     → -3.25
+   -4 và -5         → -9
+   0 và 0           →  0
+Sáu nhóm lời giải lần lượt tính a + b, a + abs(b), abs(a + b), a - b, a * b và a + b + 1. Các biểu thức sai được dùng để tạo nhiều mức điểm. Thay bộ test có thể làm thay đổi kết quả. Đề có sẵn phải có mỗi test gồm đúng hai số cách nhau bằng khoảng trắng hoặc xuống dòng, và đáp án là một số. Dấu thập phân là dấu chấm.
+
+KHI GẶP LỖI
+
+• Nếu cửa sổ nhắc mysql.php khi mới mở, bạn đang chạy gói cũ. Thoát rồi mở bao-cao-ab\0-KIEM-TRA.bat trong dự án gốc. Dòng đầu phải hiện v3.
+• MySQL 1045 hoặc 1698. Máy chủ từ chối đăng nhập. Kiểm tra website trên cùng máy và thông tin trong config/database.php. Không gửi mật khẩu hoặc hình chụp cấu hình.
+• MySQL 2002 hoặc 2003. Kiểm tra dịch vụ MySQL hoặc MariaDB đang chạy. Nếu trang web hoạt động, đối chiếu đường dẫn PHP CLI, cổng và máy chủ mà website dùng. Nếu máy đã có dịch vụ MySQL riêng, không bật thêm dịch vụ trùng cổng.
+• MySQL 1044, 1142 hoặc 1143. Tài khoản thiếu quyền trên dữ liệu của dự án. Các bước tạo và dọn cần đọc, thêm, cập nhật và xóa dữ liệu thử. Không cần cấp quyền toàn máy chủ.
+• MySQL 1049. Kiểm tra tên CSDL mà dự án đang kết nối. Chỉ kiểm tra, không nhập đè dữ liệu.
+• Lệnh kiểm tra không thử ghi vào CSDL. Kết nối thành công chưa chứng minh có đủ quyền ghi hoặc đã cài Python. Nếu cần hỗ trợ, gửi riêng dòng “Dừng” sau khi ẩn thông tin cá nhân.
+
+• Yêu cầu PHP CLI 8.2 trở lên với pdo_mysql, mbstring, ctype và proc_open. Cần Python 3 chạy được bằng PYTHON_CMD trong config/judge_config.php. Xuất Excel cần phần mở rộng zip của PHP.
+• Kiểm tra website kết nối được MySQL cục bộ trước. Bản cũ tự nhận cổng từ MySQL khi thiếu DB_PORT. Cấu trúc 10 bảng và khóa ngoại theo chamdiem.sql của nhóm 4. Không dùng công cụ trên máy chủ thật.
+• Nếu dùng ID bài riêng có nhiều test, có thể phải chờ lâu. Ví dụ 100 test cho 16 em cần 1.600 lượt chạy Python. Để thử nhanh, dùng bộ 5 test.
+• Không thấy lớp mẫu thì kiểm tra tài khoản giáo viên đã chọn và CSDL mà website sử dụng. Nếu đường dẫn web khác /chamdiem, vào trang như thường rồi lọc lớp.
+• Khi tạo hoặc chấm lỗi, công cụ hoàn tác lô đang chạy. Nếu dọn bị từ chối do có sửa đổi bên ngoài, giữ nguyên thư mục và kiểm tra trên bản sao dữ liệu, không xóa theo tên lớp.
+• Các lệnh tương đương dưới đây chạy ở thư mục có demo.php, dành cho máy đã có php trong PATH.
+
+   php demo.php check
+   php demo.php create
+   php demo.php status
+   php demo.php more
+   php demo.php clean

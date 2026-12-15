@@ -1,0 +1,64 @@
+PHPUnit 11.5.57 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.4.27
+Configuration: phpunit.xml
+
+....................................................              52 / 52 (100%)
+
+Time: 00:00.014, Memory: 8.00 MB
+
+Outputs Match
+ ✔ Outputs match with data set "A01 Hai chuỗi rỗng"
+ ✔ Outputs match with data set "A02 Chỉ có ký tự trắng"
+ ✔ Outputs match with data set "A03 Thiếu kết quả"
+ ✔ Outputs match with data set "A04 Thừa kết quả"
+ ✔ Outputs match with data set "A05 Văn bản trùng khớp"
+ ✔ Outputs match with data set "A06 Kết dòng CRLF và LF"
+ ✔ Outputs match with data set "A07 CR đơn nằm giữa"
+ ✔ Outputs match with data set "A08 Bỏ dấu cách cuối dòng"
+ ✔ Outputs match with data set "A09 Nhiều dòng trống cuối"
+ ✔ Outputs match with data set "A10 Khoảng trắng ở đầu"
+ ✔ Outputs match with data set "B01 Nhiều dấu cách"
+ ✔ Outputs match with data set "B02 Tab thay dấu cách"
+ ✔ Outputs match with data set "B03 Xuống dòng giữa hai từ"
+ ✔ Outputs match with data set "B04 Thiếu phần tử cuối"
+ ✔ Outputs match with data set "B05 Thừa phần tử cuối"
+ ✔ Outputs match with data set "B06 Đảo thứ tự"
+ ✔ Outputs match with data set "B07 Ghép liền hai từ"
+ ✔ Outputs match with data set "B08 Phần tử lặp bị thiếu"
+ ✔ Outputs match with data set "B09 Sai ở giữa"
+ ✔ Outputs match with data set "B10 Sai ở cuối"
+ ✔ Outputs match with data set "C01 Phân biệt hoa thường"
+ ✔ Outputs match with data set "C02 Khác dấu tiếng Việt"
+ ✔ Outputs match with data set "C03 Tiếng Việt và tab"
+ ✔ Outputs match with data set "C04 Thiếu dấu câu"
+ ✔ Outputs match with data set "C05 Đơn vị dính liền với số"
+ ✔ Outputs match with data set "C06 Số đứng trước chữ"
+ ✔ Outputs match with data set "C07 Chữ đứng trước số"
+ ✔ Outputs match with data set "C08 Dấu phẩy thập phân"
+ ✔ Outputs match with data set "C09 Cùng ký hiệu phi số"
+ ✔ Outputs match with data set "C10 Khác cách mã hóa dấu"
+ ✔ Outputs match with data set "D01 Dưới biên dương"
+ ✔ Outputs match with data set "D02 Đúng biên dương"
+ ✔ Outputs match with data set "D03 Trên biên dương"
+ ✔ Outputs match with data set "D04 Trong biên âm"
+ ✔ Outputs match with data set "D05 Đúng biên âm"
+ ✔ Outputs match with data set "D06 Ngoài biên âm"
+ ✔ Outputs match with data set "D07 Đảo hai vế tại biên"
+ ✔ Outputs match with data set "D08 Đổi dấu vượt ngưỡng"
+ ✔ Outputs match with data set "D09 Khác biệt nhỏ ở số âm"
+ ✔ Outputs match with data set "D10 Sai số tuyệt đối lớn"
+ ✔ Outputs match with data set "E01 Số có số 0 ở đầu"
+ ✔ Outputs match with data set "E02 Dấu cộng và phần lẻ"
+ ✔ Outputs match with data set "E03 Ký hiệu khoa học"
+ ✔ Outputs match with data set "E04 Số âm bằng 0"
+ ✔ Outputs match with data set "E05 Nhiều cặp số tương đương"
+ ✔ Outputs match with data set "E06 Cặp đầu đúng, cặp sau sai"
+ ✔ Outputs match with data set "E07 Một số đúng giữa hai từ"
+ ✔ Outputs match with data set "E08 Số gần, chữ cuối sai"
+ ✔ Outputs match with data set "E09 Số nhúng trong mã lớp"
+ ✔ Outputs match with data set "E10 Số có dấu chấm ở đầu"
+ ✔ Outputs match with data set "F01 1 024 phần tử, cuối bằng nhau"
+ ✔ Outputs match with data set "F02 1 024 phần tử, sai ở cuối"
+
+OK (52 tests, 52 assertions)

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none">
+  <symbol id="bi-grid" viewBox="0 0 24 24"><path d="M3.5 3.5h7v7h-7zM14 3.5h6.5v7H14zM3.5 14h7v6.5h-7zM14 14h6.5v6.5H14z"/></symbol>
+  <symbol id="bi-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M2.8 20v-2a6.2 6.2 0 0 1 12.4 0v2M16 5.2a3.2 3.2 0 0 1 0 6.2m2 2a5.2 5.2 0 0 1 3 4.6v2"/></symbol>
+  <symbol id="bi-journal-code" viewBox="0 0 24 24"><path d="M6.5 3.5h12v17h-12A2.5 2.5 0 0 1 4 18V6a2.5 2.5 0 0 1 2.5-2.5ZM4 18c0-1.3 1-2.4 2.5-2.4h12m-8-8L8 9.5l2.5 2m2.4-4 2.5 2-2.5 2"/></symbol>
+  <symbol id="bi-inbox" viewBox="0 0 24 24"><path d="M3 14 6.5 5h11l3.5 9v5.5H3zM3 14h6l1.2 2h3.6l1.2-2h6"/></symbol>
+  <symbol id="bi-bar-chart" viewBox="0 0 24 24"><path d="M4 3v17h17M8 15v-4m5 4V6m5 9V9"/></symbol>
+  <symbol id="bi-shield-check" viewBox="0 0 24 24"><path d="M12 3 4.5 6v6c0 4 3.4 6.7 7.5 9 4.1-2.3 7.5-5 7.5-9V6zM8.7 11.8l2.1 2.1 4.6-4.8"/></symbol>
+  <symbol id="bi-check2-square" viewBox="0 0 24 24"><path d="M20 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h10M8 11l3.3 3.4L21 5"/></symbol>
+  <symbol id="bi-key" viewBox="0 0 24 24"><path d="M14 5a5.2 5.2 0 1 1 0 8l-7.5 7.5H3.8v-3l2-2h2v-2l3.6-3.6A5.2 5.2 0 0 1 14 5Z"/><circle cx="17.5" cy="8.2" r=".8"/></symbol>
+  <symbol id="bi-box-arrow-right" viewBox="0 0 24 24"><path d="M11 4H4.5v16H11m-2-8h12m-5-5 5 5-5 5"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M3.5 6h17M3.5 12h17M3.5 18h17"/></symbol>
+  <symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20a7.5 7.5 0 1 1 15 0"/></symbol>
+  <symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5zM5 12v4q7 6 14 0v-4l-7 3z" fill="currentColor" stroke="none"/><path d="M22 10v6"/></symbol>
+  <symbol id="house" viewBox="0 0 24 24"><path d="m2 11 10-8 10 8M5 10v10h5v-6h4v6h5V10"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+</svg>
