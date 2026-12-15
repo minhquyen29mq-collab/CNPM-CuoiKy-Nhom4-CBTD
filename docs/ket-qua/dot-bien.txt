@@ -1,0 +1,12 @@
+BASE PASS=52
+M01 DETECTED fails=25 first=A03 Luôn chấp nhận
+M02 DETECTED fails=27 first=A01 Luôn từ chối
+M03 DETECTED fails=3 first=D02 Loại hai đầu biên
+M04 DETECTED fails=3 first=D03 Nới ngưỡng lên mười lần
+M05 DETECTED fails=2 first=D06 Bỏ trị tuyệt đối
+M06 DETECTED fails=4 first=A03 Chỉ cần một bên là số
+M07 DETECTED fails=3 first=B09 Dừng ở cặp đầu khớp
+M08 DETECTED fails=1 first=C01 Bỏ phân biệt hoa thường
+M09 DETECTED fails=1 first=B05 Bỏ qua phần thừa
+M10 DETECTED fails=2 first=E06 Dừng ngay khi hai số gần nhau
+DETECTED=10/10

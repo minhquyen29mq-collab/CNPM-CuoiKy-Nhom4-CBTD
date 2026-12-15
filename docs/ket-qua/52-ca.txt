@@ -1,0 +1,53 @@
+PASS A01  expected=true  observed=true  Hai chuỗi rỗng
+PASS A02  expected=true  observed=true  Chỉ có ký tự trắng
+PASS A03  expected=false observed=false Thiếu kết quả
+PASS A04  expected=false observed=false Thừa kết quả
+PASS A05  expected=true  observed=true  Văn bản trùng khớp
+PASS A06  expected=true  observed=true  Kết dòng CRLF và LF
+PASS A07  expected=true  observed=true  CR đơn nằm giữa
+PASS A08  expected=true  observed=true  Bỏ dấu cách cuối dòng
+PASS A09  expected=true  observed=true  Nhiều dòng trống cuối
+PASS A10  expected=true  observed=true  Khoảng trắng ở đầu
+PASS B01  expected=true  observed=true  Nhiều dấu cách
+PASS B02  expected=true  observed=true  Tab thay dấu cách
+PASS B03  expected=true  observed=true  Xuống dòng giữa hai từ
+PASS B04  expected=false observed=false Thiếu phần tử cuối
+PASS B05  expected=false observed=false Thừa phần tử cuối
+PASS B06  expected=false observed=false Đảo thứ tự
+PASS B07  expected=false observed=false Ghép liền hai từ
+PASS B08  expected=false observed=false Phần tử lặp bị thiếu
+PASS B09  expected=false observed=false Sai ở giữa
+PASS B10  expected=false observed=false Sai ở cuối
+PASS C01  expected=false observed=false Phân biệt hoa thường
+PASS C02  expected=false observed=false Khác dấu tiếng Việt
+PASS C03  expected=true  observed=true  Tiếng Việt và tab
+PASS C04  expected=false observed=false Thiếu dấu câu
+PASS C05  expected=false observed=false Đơn vị dính liền với số
+PASS C06  expected=false observed=false Số đứng trước chữ
+PASS C07  expected=false observed=false Chữ đứng trước số
+PASS C08  expected=false observed=false Dấu phẩy thập phân
+PASS C09  expected=true  observed=true  Cùng ký hiệu phi số
+PASS C10  expected=false observed=false Khác cách mã hóa dấu
+PASS D01  expected=true  observed=true  Dưới biên dương
+PASS D02  expected=true  observed=true  Đúng biên dương
+PASS D03  expected=false observed=false Trên biên dương
+PASS D04  expected=true  observed=true  Trong biên âm
+PASS D05  expected=true  observed=true  Đúng biên âm
+PASS D06  expected=false observed=false Ngoài biên âm
+PASS D07  expected=true  observed=true  Đảo hai vế tại biên
+PASS D08  expected=false observed=false Đổi dấu vượt ngưỡng
+PASS D09  expected=true  observed=true  Khác biệt nhỏ ở số âm
+PASS D10  expected=false observed=false Sai số tuyệt đối lớn
+PASS E01  expected=true  observed=true  Số có số 0 ở đầu
+PASS E02  expected=true  observed=true  Dấu cộng và phần lẻ
+PASS E03  expected=true  observed=true  Ký hiệu khoa học
+PASS E04  expected=true  observed=true  Số âm bằng 0
+PASS E05  expected=true  observed=true  Nhiều cặp số tương đương
+PASS E06  expected=false observed=false Cặp đầu đúng, cặp sau sai
+PASS E07  expected=true  observed=true  Một số đúng giữa hai từ
+PASS E08  expected=false observed=false Số gần, chữ cuối sai
+PASS E09  expected=false observed=false Số nhúng trong mã lớp
+PASS E10  expected=true  observed=true  Số có dấu chấm ở đầu
+PASS F01  expected=true  observed=true  1 024 phần tử, cuối bằng nhau
+PASS F02  expected=false observed=false 1 024 phần tử, sai ở cuối
+TOTAL=52 PASS=52 FAIL=0

@@ -1,0 +1,30 @@
+# Thông tin cài đặt trên từng máy
+/config/database.local.php
+.env
+.env.*
+!.env.example
+*.log
+*.bak
+*.pem
+*.key
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+# Phụ thuộc và bộ nhớ tạm
+/vendor/
+/.phpunit.cache/
+.phpunit.result.cache
+__pycache__/
+*.py[cod]
+# Chỉ lưu bộ mẫu trong Test case, không lưu bài và dữ liệu chạy thử
+/uploads/*
+!/uploads/.htaccess
+!/uploads/testcases/
+/uploads/testcases/*
+!/uploads/testcases/.gitkeep
+/bao-cao-ab/du-lieu-mau.json*
+/cloudflared.exe
+/test_tz.php
+/danhsach_php.txt

@@ -1,0 +1,271 @@
+
+/* GIAO DIỆN CHẤM ĐIỂM TIN HỌC */
+:root{--navy:#092751;--blue:#2674ea;--gold:#f6bd4e}
+body{background:#f5f8fd!important;color:#0b2955}
+#wrapper{min-height:100vh;align-items:stretch}
+
+/* SIDEBAR */
+#sidebar.ui-sidebar{
+    width:235px;min-width:235px;min-height:100vh;
+    padding:17px 11px;
+    background:linear-gradient(180deg,#0c2c55,#041a38);
+    color:white
+}
+.ui-brand{
+    display:flex;align-items:center;gap:11px;
+    padding:8px 10px 19px;margin-bottom:13px;
+    border-bottom:1px solid #ffffff25;
+    color:white;text-decoration:none;
+    font-size:18px;font-weight:700;line-height:1.25
+}
+.ui-brand:hover{color:white}
+.ui-brand-icon{font-size:37px;color:#ffda93}
+.ui-brand small{
+    display:block;width:40px;margin-top:7px;
+    border-bottom:2px solid var(--gold)
+}
+.ui-navigation{display:grid;gap:5px}
+.ui-nav-link{
+    display:flex;align-items:center;gap:12px;
+    padding:12px 13px;border-radius:9px;
+    color:#e8f0ff;text-decoration:none;font-size:13px
+}
+.ui-nav-link i{font-size:17px;width:22px;text-align:center}
+.ui-nav-link:hover{background:#ffffff16;color:white}
+.ui-nav-link.active{
+    color:white;
+    background:linear-gradient(90deg,#176bc5,#0c3b75);
+    border-left:3px solid var(--gold);
+    box-shadow:0 4px 12px #00172c40
+}
+
+/* BỐ CỤC CHÍNH */
+.ui-main{
+    min-width:0;padding:0 22px 26px;
+    background:#f5f8fd;position:relative
+}
+.ui-topbar{
+    display:flex;align-items:center;
+    justify-content:flex-end;
+    min-height:53px;margin-bottom:12px
+}
+
+/* XÓA LỜI CHÀO NGUYỄN THỊ MINH QUYÊN */
+.ui-topbar-intro{display:none!important}
+.ui-goldline{display:none!important}
+
+/* AVATAR GÓC PHẢI */
+.ui-main:has(> .ui-hero) > .ui-topbar{
+    position:absolute;top:9px;left:42px;right:29px;
+    z-index:10;margin:0;min-height:43px
+}
+.ui-account-menu{position:relative;z-index:20}
+.ui-account{
+    display:flex;align-items:center;gap:10px;
+    padding:5px 12px 5px 5px;border-radius:26px;
+    background:#0a3974;color:white;
+    font-size:12px;list-style:none;cursor:pointer
+}
+.ui-account::-webkit-details-marker{display:none}
+.ui-avatar{
+    display:grid;place-items:center;
+    width:31px;height:31px;border-radius:50%;
+    background:#062752;font-size:19px
+}
+.ui-account-menu[open] .bi-chevron-down{
+    transform:rotate(180deg)
+}
+.ui-account-dropdown{
+    position:absolute;right:0;top:calc(100% + 8px);
+    width:235px;padding:15px;background:white;
+    color:#0b2955;border:1px solid #dfe8f7;
+    border-radius:12px;box-shadow:0 12px 28px #0b326030
+}
+
+/* BANNER */
+.ui-hero{
+    position:relative;min-height:204px;
+    margin-bottom:13px;overflow:hidden;
+    border-radius:0 0 16px 16px;
+    background:
+      linear-gradient(90deg,#fff 0%,#fffffffa 23%,#ffffff99 38%,transparent 59%),
+      url("../../img/dashboard-study.jpg") right center/78% 100% no-repeat,
+      #fff
+}
+.ui-hero-copy{
+    position:relative;z-index:2;
+    padding:59px 26px 18px;max-width:55%
+}
+.ui-welcome{font-size:13px;color:#6c85a6}
+.ui-hero h1{
+    font-size:37px;font-weight:800;
+    color:#082650;margin:3px 0 9px
+}
+.ui-hero p{font-size:13px;color:#6f87a8;margin:0}
+.ui-hero-art{display:none!important}
+
+/* BỐN THẺ THỐNG KÊ */
+.ui-stats{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:12px;margin-bottom:12px
+}
+.ui-stat{
+    position:relative;display:flex;align-items:center;
+    gap:12px;min-height:101px;padding:14px;
+    background:white;border:1px solid #dfe9f8;
+    border-radius:14px;color:#0b2955;
+    text-decoration:none;overflow:hidden;
+    box-shadow:0 5px 15px #0b438013;
+    transition:transform .2s
+}
+.ui-stat:hover{color:#0b2955;transform:translateY(-2px)}
+.ui-stat::after{
+    content:"";position:absolute;
+    left:-10%;bottom:-36px;width:120%;height:67px;
+    border-radius:50%;background:var(--soft);
+    transform:rotate(-4deg)
+}
+.ui-stat-icon{
+    position:relative;z-index:1;
+    display:grid;place-items:center;
+    width:43px;height:43px;flex-shrink:0;
+    border-radius:11px;background:var(--accent);
+    color:white;font-size:21px
+}
+.ui-stat-data{position:relative;z-index:1}
+.ui-stat-data strong{
+    display:block;font-size:28px;
+    font-weight:800;line-height:1.1
+}
+.ui-stat-data small{font-size:12px;color:#7388a7}
+.ui-stat-arrow{display:none!important}
+.ui-stat-blue{--accent:#2876ed;--soft:#e5efff}
+.ui-stat-green{--accent:#00b87c;--soft:#e2faf0}
+.ui-stat-orange{--accent:#ffa500;--soft:#fff2de}
+.ui-stat-purple{--accent:#943dea;--soft:#f1e4ff}
+
+/* CẦN CHẤM VÀ SẮP HẾT HẠN */
+.ui-tasks{
+    display:grid;grid-template-columns:1fr 1fr;
+    gap:12px;margin-bottom:13px
+}
+.ui-task,.ui-recent{
+    position:relative;background:white;
+    border:1px solid #dfe9f8;
+    border-radius:14px;box-shadow:0 5px 15px #0b438013
+}
+.ui-task{
+    display:flex;gap:13px;min-height:103px;
+    padding:17px;overflow:hidden
+}
+.ui-task-symbol{
+    font-size:25px;color:#2674ea;
+    position:relative;z-index:1
+}
+.ui-task-gold .ui-task-symbol{color:#f6a400}
+.ui-task h2{
+    font-size:15px;font-weight:750;
+    color:#0b2955;margin:2px 0 9px;
+    position:relative;z-index:1
+}
+.ui-task p{
+    font-size:12px;color:#7388a7;
+    margin:0;position:relative;z-index:1
+}
+.ui-task::after{
+    content:"▤";position:absolute;
+    right:25px;bottom:-13px;
+    font-size:84px;line-height:1;
+    color:#cfe1fc;opacity:.55;
+    transform:rotate(-15deg);pointer-events:none
+}
+.ui-task-gold::after{
+    content:"◷";color:#ffe0a5;transform:none
+}
+.ui-task-watermark{display:none}
+.ui-plain-list{list-style:none;margin:0;padding:0}
+.ui-plain-list li{
+    display:flex;justify-content:space-between;
+    gap:10px;padding:9px 0;
+    border-bottom:1px solid #edf2f9;font-size:12px
+}
+.ui-plain-list small{
+    display:block;color:#8094ae;margin-top:4px
+}
+.ui-plain-list a{color:#2169cf;text-decoration:none}
+
+/* BẢNG BÀI NỘP GẦN ĐÂY */
+.ui-recent{
+    padding:14px 16px 18px;min-height:260px
+}
+.ui-recent-title{
+    display:flex;justify-content:space-between;
+    align-items:center;gap:10px;margin-bottom:12px
+}
+.ui-recent-title h2{
+    font-size:16px;font-weight:750;
+    color:#082650;margin:0
+}
+.ui-recent-title h2 i{
+    color:#2876ed;margin-right:8px
+}
+.ui-recent-title a{
+    font-size:12px;color:#2169cf;text-decoration:none
+}
+.ui-results thead th{
+    background:#082e60!important;
+    color:white!important;
+    border-color:#154578!important;
+    padding:10px;font-size:12px
+}
+.ui-results thead th:first-child{
+    border-radius:8px 0 0 8px
+}
+.ui-results thead th:last-child{
+    border-radius:0 8px 8px 0
+}
+.ui-results td{
+    padding:11px;vertical-align:middle;font-size:12px
+}
+.ui-empty{
+    display:flex;flex-direction:column;
+    align-items:center;justify-content:center;
+    min-height:170px;gap:6px;text-align:center
+}
+.ui-empty i{font-size:42px;color:#b4d1f7}
+.ui-empty strong{font-size:14px;color:#0b2955}
+.ui-empty span{font-size:12px;color:#8094ae}
+
+/* MÀN HÌNH NHỎ */
+@media(max-width:1100px){
+    .ui-stats{
+        grid-template-columns:repeat(2,minmax(0,1fr))
+    }
+}
+@media(max-width:768px){
+    #wrapper{display:block!important}
+    #sidebar.ui-sidebar{
+        width:100%;min-width:0;min-height:auto
+    }
+    .ui-navigation{display:flex;overflow-x:auto}
+    .ui-nav-link{white-space:nowrap}
+    .ui-main{padding:12px}
+    .ui-main:has(> .ui-hero) > .ui-topbar{
+        position:relative;top:auto;
+        left:auto;right:auto;margin-bottom:10px
+    }
+    .ui-hero{border-radius:14px;min-height:170px}
+    .ui-hero-copy{padding:25px;max-width:80%}
+    .ui-tasks{grid-template-columns:1fr}
+}
+@media(max-width:520px){
+    .ui-stats{gap:8px}
+    .ui-stat{padding:9px;gap:7px}
+    .ui-stat-icon{
+        width:34px;height:34px;font-size:17px
+    }
+    .ui-stat-data strong{font-size:23px}
+    .ui-stat-data small{font-size:11px}
+    .ui-hero h1{font-size:28px}
+}
